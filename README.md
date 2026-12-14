@@ -15,6 +15,8 @@ MATLAB Sandbox allows you to:
 - Monitor runtime security events.
 - Access MATLAB from external applications, such as the MATLAB MCP Server.
 
+For details on how the sandbox isolates MATLAB, including the container topology, network design, and security boundaries, see [Architecture.md](ARCHITECTURE.md).
+
 ---
 
 ## Table of Contents
